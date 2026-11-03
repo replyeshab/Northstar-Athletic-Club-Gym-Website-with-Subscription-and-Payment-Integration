@@ -221,7 +221,7 @@ export default function HomePage({ onAuthRequest }) {
 
       <section className="visit-section" id="visit">
         <div className="visit-topline"><span className="eyebrow">COME FIND US</span><span>THE COFFEE IS GOOD, TOO.</span></div>
-        <div className="visit-main"><h2>Better days<br />start <em>here.</em></h2><div className="visit-cta"><p>214 W Huron Street<br />Chicago, IL 60654</p><p>Weekdays 6am — 10pm<br />Weekends 8am — 8pm</p><a className="button button-lime" href="#plans">Find your way in <ArrowUpRight size={16} /></a></div></div>
+        <div className="visit-main"><h2>Better days<br />start <em>here.</em></h2><div className="visit-cta"><p>212 Park Street<br />Kolkata, 700001</p><p>Weekdays 6am — 10pm<br />Weekends 8am — 8pm</p><a className="button button-lime" href="#plans">Find your way in <ArrowUpRight size={16} /></a></div></div>
         <div className="visit-stamp">NORTH<br />STAR <span>✳</span><small>ATHLETIC CLUB</small></div>
       </section>
     </main>
