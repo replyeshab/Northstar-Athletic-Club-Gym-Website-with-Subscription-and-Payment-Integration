@@ -141,7 +141,7 @@ export default function HomePage({ onAuthRequest }) {
       <section className="approach-section section-pad" id="approach">
         <div className="section-topline"><span className="eyebrow">01 — THE NORTHSTAR WAY</span><span className="section-note">A better relationship with your body, built one visit at a time.</span></div>
         <div className="approach-grid">
-          <motion.div className="approach-heading" initial="hidden" whileInView="show" viewport={{ once: true, amount: .25 }} variants={reveal}>
+          <motion.div className="approach-heading" initial="hidden" whileInView="show" viewport={{ once: true, amount: .25 }} variants={reveal} whileHover={{ y: -3 }}>
             <h2>Strength is<br /><em>earned.</em></h2>
             <p>A focused training environment built around expert guidance, considered programming and measurable progress.</p>
             <a className="arrow-link" href="#studio">A little about us <ArrowUpRight size={15} /></a>
@@ -197,7 +197,7 @@ export default function HomePage({ onAuthRequest }) {
         <div className="section-topline"><span className="eyebrow">04 — YOUR NEXT CHAPTER</span><span className="section-note">Simple plans. No weird pressure. Change your plan any time.</span></div>
         <div className="membership-heading"><h2>Find your<br /><em>way in.</em></h2><p>Start with what works today. We'll be here for wherever you go next.</p></div>
         <div className="plans-grid">
-          {plans.map((plan, index) => <motion.article className={'plan-card ' + (plan.featured ? 'featured' : '')} key={plan.id} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * .08 }}>
+          {plans.map((plan, index) => <motion.article className={'plan-card ' + (plan.featured ? 'featured' : '')} key={plan.id} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * .08 }} whileHover={{ y: -7, scale: 1.01 }} whileTap={{ scale: .99 }}>
             {plan.featured && <div className="plan-ribbon"><span>MEMBER FAVORITE</span><span>✳</span></div>}
             <div className="plan-top"><div><span className="eyebrow">{plan.id === 'founders' ? 'THE PERSONAL ONE' : plan.id === 'all-access' ? 'THE FULL PICTURE' : 'THE OPEN DOOR'}</span><h3>{plan.name}</h3><p>{plan.description}</p></div><span className="plan-mark">{index === 0 ? '01' : index === 1 ? '02' : '03'}</span></div>
             <div className="plan-price">{formatMoney(plan.price, plan.currency || 'USD')}<span>/ month</span></div>
