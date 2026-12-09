@@ -1951,3 +1951,21 @@ img { display: block; max-width: 100%; }
   .site-shell .hero-main h1 { font-size: clamp(60px, 16vw, 76px) !important; }
   .site-shell .hero-main .hero-copy { font-size: 13px !important; }
 }
+
+
+/* Final mobile hero card correction: keep the feature panel in normal flow
+   after the copy and CTAs; never anchor it to the hero's bottom edge. */
+@media (max-width: 700px) {
+  .site-shell .hero-content > .hero-card {
+    position: static !important;
+    inset: auto !important;
+    float: none !important;
+    display: flex !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-height: 76px !important;
+    margin: 28px 0 0 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+}
