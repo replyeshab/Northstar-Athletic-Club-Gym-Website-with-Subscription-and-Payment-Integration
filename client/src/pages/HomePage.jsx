@@ -5,6 +5,7 @@ import { ArrowDownRight, ArrowRight, ArrowUpRight, Bell, Check, ChevronRight, Cl
 import { api, formatDate, formatMoney, formatTime, post } from '../api';
 import { useAuth } from '../auth';
 import { openRazorpayCheckout } from '../razorpay';
+import CinematicScene from '../components/CinematicScene';
 
 const fallbackPlans = [
   { id: 'essential', name: 'Essential', price: 49, currency: 'INR', description: 'A strong place to start.', features: ['Open gym, any day', '2 group classes / month', 'Locker + towel service', 'Member community'] },
@@ -111,6 +112,7 @@ export default function HomePage({ onAuthRequest }) {
     <main>
       <section className="hero">
         <div className="hero-photo" aria-hidden="true" />
+        <CinematicScene />
         <div className="hero-grain" aria-hidden="true" />
         <div className="hero-content">
           <motion.div initial="hidden" animate="show" variants={{ show: { transition: { staggerChildren: .1 } } }}>
