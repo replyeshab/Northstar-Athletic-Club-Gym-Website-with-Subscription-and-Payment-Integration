@@ -3,6 +3,7 @@ services:
     name: northstar-athletic-club
     runtime: node
     plan: free
+    autoDeploy: true
     buildCommand: npm ci && npm run build && npm prune --omit=dev
     startCommand: npm start
     healthCheckPath: /api/health
