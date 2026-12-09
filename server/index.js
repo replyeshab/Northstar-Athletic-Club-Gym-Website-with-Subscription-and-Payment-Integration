@@ -50,8 +50,8 @@ app.use(helmet({
       imgSrc: ["'self'", 'data:', 'https://images.unsplash.com', 'https://*.googleusercontent.com'],
       styleSrc: ["'self'", "'unsafe-inline'", 'https://fonts.googleapis.com'],
       fontSrc: ["'self'", 'data:', 'https://fonts.gstatic.com'],
-      scriptSrc: ["'self'", 'https://checkout.razorpay.com'],
-      connectSrc: ["'self'", 'https://api.razorpay.com', 'https://checkout.razorpay.com'],
+      scriptSrc: ["'self'", 'https://cdn.jsdelivr.net', 'https://checkout.razorpay.com'],
+      connectSrc: ["'self'", 'https://cdn.jsdelivr.net', 'https://api.razorpay.com', 'https://checkout.razorpay.com'],
       frameSrc: ['https://api.razorpay.com', 'https://checkout.razorpay.com'],
     },
   },
@@ -834,7 +834,18 @@ app.post('/api/payments/resume-membership', authRequired, asyncRoute(async (req,
 app.use('/api/admin', authRequired, adminRequired, adminRouter);
 
 const staticDir = path.resolve(here, '../client/dist');
-app.use(express.static(staticDir, { maxAge: process.env.NODE_ENV === 'production' ? '1h' : 0 }));
+app.use(express.static(staticDir, {
+  maxAge: process.env.NODE_ENV === 'production' ? '1h' : 0,
+  setHeaders(res, filePath) {
+    // Never cache the HTML entry point: it references the current hashed Vite assets.
+    // Hashed JS/CSS assets can remain cached safely across deployments.
+    if (path.basename(filePath) === 'index.html') {
+      res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate, proxy-revalidate');
+      res.setHeader('Pragma', 'no-cache');
+      res.setHeader('Expires', '0');
+    }
+  },
+}));
 app.get(/.*/, (req, res, next) => {
   if (req.path === '/api' || req.path.startsWith('/api/')) return next();
   return res.sendFile(path.join(staticDir, 'index.html'), (error) => error && next(error));
