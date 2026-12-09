@@ -1669,3 +1669,174 @@ img { display: block; max-width: 100%; }
 .site-shell .studio-image-label,
 .site-shell .studio-side-text { color: #fff; }
 .site-shell .studio-copy .eyebrow { color: #ff7a83; }
+
+
+/* CINEMATIC NORTHSTAR — layered lighting, precise mobile composition, and depth. */
+.site-shell .hero { isolation: isolate; overflow: clip; min-height: min(900px, 100svh); }
+.site-shell .hero-photo { z-index: -3; animation: northstar-cinematic-zoom 24s ease-in-out infinite alternate; }
+.site-shell .hero-grain { z-index: -1; opacity: .16; }
+.site-shell .cinematic-scene {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: .82;
+  mix-blend-mode: screen;
+  mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.1) 28%, #000 58%, #000 100%);
+}
+.site-shell .cinematic-canvas { display: block; width: 100%; height: 100%; }
+.site-shell .hero-content { z-index: 2; width: 100%; }
+.site-shell .hero-content > div:first-child { position: relative; z-index: 2; }
+.site-shell .hero h1 { color: #fff !important; text-shadow: 0 5px 32px rgba(0,0,0,.72); }
+.site-shell .hero h1 em { color: #ff2638 !important; text-shadow: 0 5px 30px rgba(237,28,46,.2); }
+.site-shell .hero-copy { color: rgba(255,255,255,.96) !important; text-shadow: 0 2px 18px rgba(0,0,0,.9); }
+.site-shell .hero-eyebrow { color: #fff !important; }
+.site-shell .hero-card {
+  border-color: rgba(255,255,255,.32);
+  background: linear-gradient(120deg,rgba(12,12,15,.92),rgba(12,12,15,.72));
+  box-shadow: 0 24px 80px rgba(0,0,0,.5), inset 0 1px rgba(255,255,255,.08);
+  backdrop-filter: blur(18px);
+}
+.site-shell .hero-card strong { color: #fff !important; }
+.site-shell .hero-card span { color: rgba(255,255,255,.8) !important; }
+.site-shell .hero-actions .button-lime { color: #fff; background: #ed1c2e; }
+.site-shell .hero-actions .button-lime:hover { background: #ff3445; }
+.site-shell .hero-actions .button-ghost { color: #fff; border-color: rgba(255,255,255,.68); background: rgba(0,0,0,.28); }
+.site-shell .hero-footnote { color: rgba(255,255,255,.88) !important; }
+.site-shell .hero-footnote .status-pulse { background: #ff2638; }
+@keyframes northstar-cinematic-zoom {
+  0% { transform: scale(1.025) translate3d(0,0,0); }
+  100% { transform: scale(1.11) translate3d(-1.3%,.5%,0); }
+}
+@keyframes northstar-scanline {
+  0% { transform: translateY(-110%); opacity: 0; }
+  15%,85% { opacity: .24; }
+  100% { transform: translateY(110%); opacity: 0; }
+}
+.site-shell .hero::after {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(110deg,transparent 35%,rgba(255,255,255,.035) 50%,transparent 65%);
+  transform: translateX(-100%);
+  animation: northstar-light-sweep 11s ease-in-out infinite;
+}
+@keyframes northstar-light-sweep {
+  0%,55% { transform: translateX(-100%); }
+  78%,100% { transform: translateX(100%); }
+}
+.site-shell .intro-strip,
+.site-shell .approach-heading,
+.site-shell .class-heading-row,
+.site-shell .membership-heading,
+.site-shell .community-heading { position: relative; }
+.site-shell .class-type { transform: translateZ(0); }
+.site-shell .class-type::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(115deg,transparent 30%,rgba(255,255,255,.12) 48%,transparent 65%);
+  transform: translateX(-130%);
+  transition: transform .8s ease;
+}
+.site-shell .class-type:hover::after { transform: translateX(130%); }
+.site-shell .mobile-menu-toggle {
+  color: #fff !important;
+  border: 1px solid rgba(255,255,255,.5) !important;
+  background: rgba(0,0,0,.45) !important;
+  box-shadow: 0 4px 18px rgba(0,0,0,.3);
+}
+@media (max-width: 700px) {
+  .site-shell .hero {
+    display: block;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: hidden;
+  }
+  .site-shell .hero-content {
+    display: flex !important;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 132px 22px 58px !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+  }
+  .site-shell .hero-content > div:first-child {
+    width: 100% !important;
+    max-width: none !important;
+  }
+  .site-shell .hero h1 {
+    display: block;
+    max-width: 100%;
+    font-size: clamp(68px,17vw,112px) !important;
+    line-height: .86 !important;
+    overflow: visible;
+  }
+  .site-shell .hero-copy {
+    display: block;
+    max-width: 38ch !important;
+    margin: 22px 0 24px !important;
+    font-size: 14px !important;
+    line-height: 1.75 !important;
+  }
+  .site-shell .hero-actions {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    width: 100%;
+  }
+  .site-shell .hero-actions .button {
+    min-width: 0;
+    min-height: 52px;
+    padding: 0 10px;
+    font-size: 10px;
+    line-height: 1.35;
+    white-space: normal;
+  }
+  .site-shell .hero-footnote {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 28px;
+    font-size: 8px;
+    line-height: 1.8;
+  }
+  .site-shell .hero-content > .hero-card,
+  .site-shell .hero-card {
+    position: relative !important;
+    inset: auto !important;
+    display: flex !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-height: 78px;
+    margin: 30px 0 0 !important;
+    padding: 15px !important;
+    transform: none;
+  }
+  .site-shell .hero-card > div:nth-child(2) { min-width: 0; }
+  .site-shell .hero-card strong { font-size: 12px !important; }
+  .site-shell .hero-card span { font-size: 10px !important; }
+  .site-shell .hero-scroll,
+  .site-shell .hero-side-note { display: none !important; }
+  .site-shell .hero-index { right: 22px; bottom: 18px; z-index: 3; }
+  .site-shell .cinematic-scene { opacity: .48; mask-image: linear-gradient(180deg,transparent 5%,#000 42%,#000 85%,transparent); }
+}
+@media (max-width: 420px) {
+  .site-shell .hero-content { padding: 120px 18px 56px !important; }
+  .site-shell .hero h1 { font-size: clamp(62px,17vw,78px) !important; }
+  .site-shell .hero-actions { grid-template-columns: 1fr; }
+  .site-shell .hero-actions .button { justify-content: space-between; padding: 0 16px; }
+  .site-shell .hero-card { gap: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-shell .hero-photo,
+  .site-shell .hero::after,
+  .site-shell .class-type::after { animation: none !important; transition: none !important; }
+}
