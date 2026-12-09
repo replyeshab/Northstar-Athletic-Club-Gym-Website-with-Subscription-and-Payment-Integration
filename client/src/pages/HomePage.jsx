@@ -124,9 +124,9 @@ export default function HomePage({ onAuthRequest }) {
               <button className="button button-ghost" onClick={bookSession}><span className="play-mark">↗</span> Explore classes</button>
             </motion.div>
             <motion.div variants={reveal} className="hero-footnote"><span className="status-pulse" /> STRENGTH <span className="footnote-divider">/</span> CONDITIONING <span className="footnote-divider">/</span> RECOVERY</motion.div>
+          </motion.div>
           <motion.div className="hero-card" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: .55 }} whileHover={{ y: -4, scale: 1.015 }}>
             <div className="hero-card-icon"><Dumbbell size={17} /></div><div><strong>A stronger standard</strong><span>Built one session at a time.</span></div><ArrowUpRight size={16} />
-          </motion.div>
           </motion.div>
           <motion.div className="hero-side-note" initial={{ opacity: 0, x: 12 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: .65 }}>22° 34' N<br />88° 22' E <span>KOLKATA, INDIA</span></motion.div>
           <a className="hero-scroll" href="#approach"><span>SCROLL TO EXPLORE</span><ArrowDownRight size={16} /></a>
