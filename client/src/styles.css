@@ -2037,3 +2037,295 @@ img { display: block; max-width: 100%; }
 @media (max-width: 700px) {
   .site-shell .hero-main .hero-eyebrow { margin-top: 0 !important; }
 }
+
+
+/* Northstar dashboard design system — shared by member and admin areas. */
+.portal-shell,
+.admin-shell {
+  --dash-black: #0b0b0d;
+  --dash-red: #ed1c2e;
+  --dash-red-hover: #ff3545;
+  --dash-white: #ffffff;
+  --dash-canvas: #f4f4f5;
+  --dash-surface: #ffffff;
+  --dash-muted: #66666e;
+  --dash-subtle: #8b8b93;
+  --dash-border: rgba(11,11,13,.12);
+  --dash-heading: 'Barlow Condensed', sans-serif;
+  --dash-body: 'Inter', sans-serif;
+  min-height: 100vh;
+  color: var(--dash-black);
+  background: var(--dash-canvas);
+  font-family: var(--dash-body);
+}
+.portal-shell *,
+.admin-shell * { font-family: inherit; }
+.portal-shell :is(h1,h2,h3,h4,.wordmark,.admin-metric > b,.admin-revenue b,.member-plan-price),
+.admin-shell :is(h1,h2,h3,h4,.wordmark,.admin-metric > b,.admin-revenue b,.member-plan-price) {
+  font-family: var(--dash-heading);
+  letter-spacing: -.025em;
+}
+.portal-shell :is(button,input,select,textarea),
+.admin-shell :is(button,input,select,textarea) { font-family: var(--dash-body); }
+
+/* Shared top bar and brand treatment. */
+.portal-shell .portal-topbar,
+.admin-shell .admin-topbar {
+  color: var(--dash-white);
+  border-bottom: 1px solid rgba(255,255,255,.12);
+  background: rgba(11,11,13,.97);
+}
+.portal-shell .portal-topbar .wordmark,
+.admin-shell .admin-topbar .wordmark { color: #fff; }
+.portal-shell .portal-topbar .wordmark small,
+.admin-shell .admin-topbar .wordmark small { color: rgba(255,255,255,.58); }
+.portal-shell .portal-topbar .brand-mark,
+.admin-shell .admin-topbar .brand-mark { border-color: rgba(255,255,255,.8); }
+.portal-shell .portal-welcome,
+.admin-shell .admin-mode,
+.admin-shell .admin-user { color: rgba(255,255,255,.68); }
+.portal-shell .portal-avatar {
+  color: #fff;
+  background: var(--dash-red);
+}
+.admin-shell .admin-mode svg { color: var(--dash-red); }
+.portal-shell .portal-signout,
+.admin-shell .admin-signout {
+  color: #fff;
+  border-color: rgba(255,255,255,.28);
+  background: transparent;
+}
+.portal-shell .portal-signout:hover,
+.admin-shell .admin-signout:hover {
+  color: #fff;
+  border-color: var(--dash-red);
+  background: var(--dash-red);
+}
+
+/* Navigation: one consistent black rail, red active indicator. */
+.portal-shell .portal-sidebar,
+.admin-shell .admin-sidebar {
+  color: #fff;
+  border-color: rgba(255,255,255,.1);
+  background: #111113;
+}
+.portal-shell .portal-sidebar .wordmark,
+.admin-shell .admin-sidebar .wordmark { color: #fff; }
+.portal-shell .member-avatar-large,
+.admin-shell .member-mini-avatar,
+.admin-shell .member-table-name i {
+  color: #fff;
+  background: rgba(237,28,46,.16);
+  border: 1px solid rgba(237,28,46,.38);
+}
+.portal-shell .portal-nav button,
+.admin-shell .admin-sidebar nav button {
+  color: rgba(255,255,255,.68);
+  border-radius: 3px;
+  background: transparent;
+}
+.portal-shell .portal-nav button:hover,
+.admin-shell .admin-sidebar nav button:hover {
+  color: #fff;
+  background: rgba(255,255,255,.07);
+}
+.portal-shell .portal-nav button.active,
+.admin-shell .admin-sidebar nav button.active {
+  color: #fff;
+  background: rgba(237,28,46,.16);
+  box-shadow: inset 3px 0 0 var(--dash-red);
+}
+.portal-shell .portal-nav button > i {
+  color: #fff;
+  background: var(--dash-red);
+}
+.portal-shell .portal-nav .nav-chevron,
+.admin-shell .admin-sidebar nav button svg:last-child { color: #ff6670; }
+.admin-shell .admin-label,
+.admin-shell .admin-sidebar-foot { color: rgba(255,255,255,.48); }
+.admin-shell .admin-sidebar-foot { border-color: rgba(255,255,255,.12); }
+.admin-shell .admin-sidebar-foot small { color: rgba(255,255,255,.42); }
+.admin-shell .admin-sidebar-foot .status-pulse { background: var(--dash-red); }
+
+/* Page headings, helper copy and section labels. */
+.portal-shell .portal-page-title h1,
+.admin-shell .admin-page-heading h1 { color: var(--dash-black); }
+.portal-shell .portal-page-title h1 em { color: var(--dash-red); }
+.portal-shell .portal-page-title > div > p,
+.admin-shell .admin-page-heading > p { color: var(--dash-muted); }
+.portal-shell .member-since,
+.portal-shell .member-since svg { color: var(--dash-red); }
+.portal-shell .eyebrow,
+.admin-shell .eyebrow { color: #b51220; }
+
+/* Cards and panels use clean white surfaces with restrained red accents. */
+.portal-shell :is(.next-session-card,.portal-panel,.member-plan,.portal-empty,.portal-quote),
+.admin-shell :is(.admin-metric,.admin-panel,.admin-review-card,.admin-note,.admin-table-panel) {
+  border-color: var(--dash-border);
+  background: var(--dash-surface);
+  box-shadow: 0 5px 20px rgba(11,11,13,.035);
+}
+.portal-shell .member-membership-card,
+.admin-shell .admin-revenue {
+  color: #fff;
+  background: linear-gradient(125deg,#0b0b0d 0%,#242428 100%);
+}
+.portal-shell .member-membership-card::after,
+.admin-shell .admin-revenue::after { border-color: rgba(237,28,46,.22); }
+.portal-shell .member-membership-card .eyebrow,
+.admin-shell .admin-revenue .eyebrow { color: rgba(255,255,255,.65); }
+.portal-shell .member-membership-card h2,
+.admin-shell .admin-revenue b { color: #fff; }
+.portal-shell .member-membership-card > p,
+.admin-shell .admin-revenue small { color: rgba(255,255,255,.68); }
+.portal-shell .membership-status.status-active {
+  color: #fff;
+  border-color: rgba(237,28,46,.65);
+  background: rgba(237,28,46,.2);
+}
+.portal-shell .portal-quote {
+  border-left: 3px solid var(--dash-red);
+  color: var(--dash-black);
+  background: #fff;
+}
+.portal-shell .portal-quote p { color: var(--dash-black); }
+.portal-shell .portal-quote > span:last-child { color: var(--dash-subtle); }
+.portal-shell .portal-section-heading h2,
+.admin-shell .admin-panel-heading h2 { color: var(--dash-black); }
+.portal-shell .portal-class-list,
+.portal-shell .portal-class-row { border-color: var(--dash-border); }
+.portal-shell .portal-class-row { color: var(--dash-black); }
+.portal-shell .portal-class-row:hover { background: #f8e9eb; }
+.portal-shell .portal-class-row > svg { color: var(--dash-red); }
+.portal-shell .member-plan.highlight {
+  border-color: rgba(237,28,46,.5);
+  background: #fff4f5;
+}
+.portal-shell .member-plan h3,
+.portal-shell .member-plan-price { color: var(--dash-black); }
+.portal-shell .member-plan > p,
+.portal-shell .member-plan-price span { color: var(--dash-muted); }
+.portal-shell .member-plan li { color: #4f4f56; }
+.portal-shell .member-plan li svg { color: var(--dash-red); }
+.portal-shell .portal-empty { color: var(--dash-black); }
+.portal-shell .portal-empty p { color: var(--dash-muted); }
+
+/* Admin metrics, tables and controls. */
+.admin-shell .admin-metric > span,
+.admin-shell .admin-count,
+.admin-shell .admin-row-date { color: var(--dash-muted); }
+.admin-shell .admin-metric > b { color: var(--dash-black); }
+.admin-shell .admin-metric > i {
+  color: var(--dash-red);
+  background: #fff0f1;
+}
+.admin-shell .admin-panel-heading { border-color: var(--dash-border); }
+.admin-shell .admin-panel-heading > button,
+.admin-shell .admin-note > button { color: #c31424; }
+.admin-shell .admin-list-row { border-color: var(--dash-border); }
+.admin-shell .admin-list-row b,
+.admin-shell .admin-table td > b,
+.admin-shell .member-table-name { color: var(--dash-black); }
+.admin-shell .admin-list-row small,
+.admin-shell .admin-table td > small { color: var(--dash-subtle); }
+.admin-shell .admin-table th {
+  color: #55555d;
+  background: #f0f0f2;
+}
+.admin-shell .admin-table td {
+  color: #4e4e56;
+  border-color: var(--dash-border);
+}
+.admin-shell .admin-status { color: var(--dash-muted); }
+.admin-shell .admin-status.active,
+.admin-shell .admin-status.attended,
+.admin-shell .admin-status.paid { color: #187344; }
+.admin-shell .admin-status.active i,
+.admin-shell .admin-status.attended i,
+.admin-shell .admin-status.paid i { background: #21945a; }
+.admin-shell .admin-status.paused,
+.admin-shell .admin-status.cancelled,
+.admin-shell .admin-status.failed { color: #bd2634; }
+.admin-shell .admin-status.paused i { background: var(--dash-red); }
+.admin-shell .admin-note { border-left: 3px solid var(--dash-red); }
+.admin-shell .admin-note b { color: var(--dash-black); }
+.admin-shell .admin-note p { color: var(--dash-muted); }
+.admin-shell .admin-search,
+.portal-shell :is(.auth-form input,.profile-form input,.admin-create-form input,.admin-create-form select),
+.admin-shell :is(.auth-form input,.profile-form input,.admin-create-form input,.admin-create-form select) {
+  color: var(--dash-black);
+  border-color: rgba(11,11,13,.18);
+  background: #fff;
+}
+.portal-shell :is(input,select,textarea):focus,
+.admin-shell :is(input,select,textarea):focus {
+  border-color: var(--dash-red) !important;
+  box-shadow: 0 0 0 3px rgba(237,28,46,.12) !important;
+  outline: none;
+}
+
+/* Consistent primary/secondary buttons in both dashboards. */
+.portal-shell .button-dark,
+.portal-shell .button-lime,
+.admin-shell .button-dark,
+.admin-shell .button-lime {
+  color: #fff;
+  border-color: var(--dash-red);
+  background: var(--dash-red);
+}
+.portal-shell .button-dark:hover:not(:disabled),
+.portal-shell .button-lime:hover:not(:disabled),
+.admin-shell .button-dark:hover:not(:disabled),
+.admin-shell .button-lime:hover:not(:disabled) {
+  color: #fff;
+  border-color: var(--dash-red-hover);
+  background: var(--dash-red-hover);
+}
+.portal-shell .button-outline,
+.admin-shell .button-outline {
+  color: var(--dash-black);
+  border-color: rgba(11,11,13,.24);
+  background: #fff;
+}
+.portal-shell .button-outline:hover:not(:disabled),
+.admin-shell .button-outline:hover:not(:disabled) {
+  color: #fff;
+  border-color: var(--dash-black);
+  background: var(--dash-black);
+}
+.portal-shell .mobile-portal-menu {
+  color: #fff;
+  border-color: var(--dash-black);
+  background: var(--dash-black);
+}
+.portal-shell .mobile-portal-menu svg { color: #ff6670; }
+.portal-shell .portal-error {
+  color: #a41422;
+  border: 1px solid rgba(237,28,46,.2);
+  background: #fff0f1;
+}
+.admin-shell .table-action {
+  color: #b51220;
+  border-color: rgba(237,28,46,.3);
+  background: #fff;
+}
+.admin-shell .table-action:hover {
+  color: #fff;
+  border-color: var(--dash-red);
+  background: var(--dash-red);
+}
+.admin-shell .table-action.danger { color: #b51220; }
+.admin-shell .table-action.danger:hover { color: #fff; }
+
+/* Keep the mobile admin navigation on-brand instead of reverting to olive. */
+@media (max-width: 700px) {
+  .admin-shell .admin-sidebar {
+    border-bottom: 1px solid rgba(255,255,255,.12);
+    background: #111113;
+  }
+  .admin-shell .admin-sidebar nav {
+    border-color: rgba(255,255,255,.12);
+    background: #111113;
+  }
+  .portal-shell .portal-sidebar { box-shadow: 15px 0 35px rgba(0,0,0,.24); }
+}
