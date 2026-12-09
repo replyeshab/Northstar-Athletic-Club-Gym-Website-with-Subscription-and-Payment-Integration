@@ -1330,7 +1330,7 @@ img { display: block; max-width: 100%; }
 .site-shell .hero-photo {
   background-image: linear-gradient(90deg,rgba(0,0,0,.93) 0%,rgba(0,0,0,.72) 43%,rgba(0,0,0,.2) 100%),
     linear-gradient(0deg,rgba(0,0,0,.78),transparent 48%),
-    url('https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=2400&q=90);
+    url('https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=2400&q=90');
   filter: saturate(.68) contrast(1.12);
 }
 .site-shell .hero h1 { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: -.025em; text-transform: uppercase; }
