@@ -8,8 +8,8 @@ import { openRazorpayCheckout } from '../razorpay';
 
 const fallbackPlans = [
   { id: 'essential', name: 'Essential', price: 49, currency: 'INR', description: 'A strong place to start.', features: ['Open gym, any day', '2 group classes / month', 'Locker + towel service', 'Member community'] },
-  { id: 'all-access', name: 'All Access', price: 89, currency: 'USD', description: 'Your whole training world.', features: ['Everything in Essential', 'Unlimited group classes', 'Sauna + recovery suite', '1 personal training session'], featured: true },
-  { id: 'founders', name: 'Founders', price: 149, currency: 'USD', description: 'Personal support, built in.', features: ['Everything in All Access', 'Weekly coach check-ins', 'Priority class booking', 'Monthly progress review'] },
+  { id: 'all-access', name: 'All Access', price: 89, currency: 'INR', description: 'Your whole training world.', features: ['Everything in Essential', 'Unlimited group classes', 'Sauna + recovery suite', '1 personal training session'], featured: true },
+  { id: 'founders', name: 'Founders', price: 149, currency: 'INR', description: 'Personal support, built in.', features: ['Everything in All Access', 'Weekly coach check-ins', 'Priority class booking', 'Monthly progress review'] },
 ];
 
 const reveal = { hidden: { opacity: 0, y: 26 }, show: { opacity: 1, y: 0, transition: { duration: .65, ease: [0.22, 1, 0.36, 1] } } };
@@ -114,18 +114,18 @@ export default function HomePage({ onAuthRequest }) {
         <div className="hero-grain" aria-hidden="true" />
         <div className="hero-content">
           <motion.div initial="hidden" animate="show" variants={{ show: { transition: { staggerChildren: .1 } } }}>
-            <motion.p variants={reveal} className="eyebrow hero-eyebrow"><span className="eyebrow-line" /> TRAIN WITH INTENTION. LIVE WITH MORE.</motion.p>
-            <motion.h1 variants={reveal}>Find your<br /><em>strong.</em></motion.h1>
-            <motion.p variants={reveal} className="hero-copy">A neighborhood club for people who want to feel better in their bodies, one good day at a time.</motion.p>
+            <motion.p variants={reveal} className="eyebrow hero-eyebrow"><span className="eyebrow-line" /> BUILT FOR THE WORK. MADE FOR THE MOMENT.</motion.p>
+            <motion.h1 variants={reveal}>Earn your<br /><em>edge.</em></motion.h1>
+            <motion.p variants={reveal} className="hero-copy">A considered training space for strength, discipline and the people who keep you moving forward.</motion.p>
             <motion.div variants={reveal} className="hero-actions">
               <a className="button button-lime" href="#plans">Find your membership <ArrowUpRight size={17} /></a>
               <button className="button button-ghost" onClick={bookSession}><span className="play-mark">↗</span> Explore classes</button>
             </motion.div>
-            <motion.div variants={reveal} className="hero-footnote"><span className="status-pulse" /> NOW OPEN · EST. 2014 <span className="footnote-divider">/</span> 06:00 — 22:00 DAILY</motion.div>
+            <motion.div variants={reveal} className="hero-footnote"><span className="status-pulse" /> STRENGTH <span className="footnote-divider">/</span> CONDITIONING <span className="footnote-divider">/</span> RECOVERY</motion.div>
           </motion.div>
-          <motion.div className="hero-side-note" initial={{ opacity: 0, x: 12 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: .65 }}>41° 52' N<br />87° 38' W <span>CHICAGO, IL</span></motion.div>
+          <motion.div className="hero-side-note" initial={{ opacity: 0, x: 12 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: .65 }}>22° 34' N<br />88° 22' E <span>KOLKATA, INDIA</span></motion.div>
           <motion.div className="hero-card" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: .55 }}>
-            <div className="hero-card-icon"><Dumbbell size={17} /></div><div><strong>Space to show up</strong><span>Whether it's day one or day 1,000.</span></div><ArrowUpRight size={16} />
+            <div className="hero-card-icon"><Dumbbell size={17} /></div><div><strong>A stronger standard</strong><span>Built one session at a time.</span></div><ArrowUpRight size={16} />
           </motion.div>
           <a className="hero-scroll" href="#approach"><span>SCROLL TO EXPLORE</span><ArrowDownRight size={16} /></a>
         </div>
@@ -134,16 +134,16 @@ export default function HomePage({ onAuthRequest }) {
 
       <section className="intro-strip">
         <div className="intro-label"><span className="eyebrow">MORE THAN A WORKOUT</span><span className="intro-arrow"><ArrowDownRight size={17} /></span></div>
-        <p>Movement is for <em>every body.</em><br />Let's make it feel like yours.</p>
-        <div className="intro-aside">Good coaching. Thoughtful spaces.<br />A little more room to be human.</div>
+        <p>Strength is built <em>on purpose.</em><br />Show up. Put in the work.</p>
+        <div className="intro-aside">Expert coaching. Intentional training.<br />A space that asks more of you.</div>
       </section>
 
       <section className="approach-section section-pad" id="approach">
         <div className="section-topline"><span className="eyebrow">01 — THE NORTHSTAR WAY</span><span className="section-note">A better relationship with your body, built one visit at a time.</span></div>
         <div className="approach-grid">
-          <motion.div className="approach-heading" initial="hidden" whileInView="show" viewport={{ once: true, amount: .25 }} variants={reveal}>
-            <h2>Strong is<br /><em>personal.</em></h2>
-            <p>We built the kind of gym we wanted to go to: expert-led, never intimidating, and full of people rooting for you.</p>
+          <motion.div className="approach-heading" initial="hidden" whileInView="show" viewport={{ once: true, amount: .25 }} variants={reveal} whileHover={{ y: -3 }}>
+            <h2>Strength is<br /><em>earned.</em></h2>
+            <p>A focused training environment built around expert guidance, considered programming and measurable progress.</p>
             <a className="arrow-link" href="#studio">A little about us <ArrowUpRight size={15} /></a>
           </motion.div>
           <div className="approach-visual">
@@ -153,15 +153,15 @@ export default function HomePage({ onAuthRequest }) {
           </div>
         </div>
         <div className="values-row">
-          <div><span className="value-number">01</span><h3>Coaching, not shouting.</h3><p>Good coaches meet you where you are, then help you find a little more.</p></div>
-          <div><span className="value-number">02</span><h3>Progress without pressure.</h3><p>We celebrate consistency, curiosity, and the days you came anyway.</p></div>
-          <div><span className="value-number">03</span><h3>Room for everyone.</h3><p>Beginner-friendly doesn't mean beginner-only. All bodies belong here.</p></div>
+          <div><span className="value-number">01</span><h3>Coaching with purpose.</h3><p>Good coaches meet you where you are, then help you find a little more.</p></div>
+          <div><span className="value-number">02</span><h3>Progress you can measure.</h3><p>We celebrate consistency, curiosity, and the days you came anyway.</p></div>
+          <div><span className="value-number">03</span><h3>Built around you.</h3><p>Beginner-friendly doesn't mean beginner-only. All bodies belong here.</p></div>
         </div>
       </section>
 
       <section className="class-section section-pad" id="classes">
         <div className="section-topline"><span className="eyebrow">02 — MOVE YOUR WAY</span><a className="arrow-link" href="#classes" onClick={(e) => { e.preventDefault(); bookSession(); }}>VIEW FULL SCHEDULE <ArrowUpRight size={15} /></a></div>
-        <div className="class-heading-row"><h2>Find your<br /><em>kind of hard.</em></h2><p>Come for the energy, stay for how good you feel afterwards. Small classes, seriously good coaches.</p></div>
+        <div className="class-heading-row"><h2>Find your<br /><em>next level.</em></h2><p>Strength, conditioning and mobility sessions led by coaches who know when to push and when to refine.</p></div>
         <div className="class-types">
           <div className="class-type class-type-photo strength"><div className="class-type-top"><span>01 / STRENGTH</span><ArrowUpRight size={18} /></div><div><h3>Lift with<br />intention.</h3><p>Build a base that carries you everywhere.</p></div></div>
           <div className="class-type class-type-photo ride"><div className="class-type-top"><span>02 / RIDE</span><ArrowUpRight size={18} /></div><div><h3>Find your<br />rhythm.</h3><p>Let the music do a little of the work.</p></div></div>
@@ -185,7 +185,7 @@ export default function HomePage({ onAuthRequest }) {
         <div className="studio-image"><img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1600&q=85" alt="Warm, light-filled strength training studio" loading="lazy" /><span className="studio-image-label">THE CLUB / FLOOR 01</span></div>
         <div className="studio-copy">
           <span className="eyebrow">03 — BUILT FOR THE WHOLE YOU</span>
-          <h2>Come as<br />you are.<br /><em>Leave more.</em></h2>
+          <h2>Train with<br />intent.<br /><em>Leave stronger.</em></h2>
           <p>Open floor plans, equipment that feels good to use, and a recovery room for when your body asks for a softer landing.</p>
           <div className="studio-amenities"><span><Check size={14} /> Sauna & cold rinse</span><span><Check size={14} /> Towel service</span><span><Check size={14} /> Quiet recovery lounge</span><span><Check size={14} /> Coffee, always</span></div>
           <a className="arrow-link" href="#visit">Come take a look <ArrowUpRight size={15} /></a>
@@ -197,7 +197,7 @@ export default function HomePage({ onAuthRequest }) {
         <div className="section-topline"><span className="eyebrow">04 — YOUR NEXT CHAPTER</span><span className="section-note">Simple plans. No weird pressure. Change your plan any time.</span></div>
         <div className="membership-heading"><h2>Find your<br /><em>way in.</em></h2><p>Start with what works today. We'll be here for wherever you go next.</p></div>
         <div className="plans-grid">
-          {plans.map((plan, index) => <motion.article className={'plan-card ' + (plan.featured ? 'featured' : '')} key={plan.id} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * .08 }}>
+          {plans.map((plan, index) => <motion.article className={'plan-card ' + (plan.featured ? 'featured' : '')} key={plan.id} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * .08 }} whileHover={{ y: -7, scale: 1.01 }} whileTap={{ scale: .99 }}>
             {plan.featured && <div className="plan-ribbon"><span>MEMBER FAVORITE</span><span>✳</span></div>}
             <div className="plan-top"><div><span className="eyebrow">{plan.id === 'founders' ? 'THE PERSONAL ONE' : plan.id === 'all-access' ? 'THE FULL PICTURE' : 'THE OPEN DOOR'}</span><h3>{plan.name}</h3><p>{plan.description}</p></div><span className="plan-mark">{index === 0 ? '01' : index === 1 ? '02' : '03'}</span></div>
             <div className="plan-price">{formatMoney(plan.price, plan.currency || 'USD')}<span>/ month</span></div>
