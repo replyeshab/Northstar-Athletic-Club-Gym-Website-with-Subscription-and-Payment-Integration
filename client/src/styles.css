@@ -1659,3 +1659,13 @@ img { display: block; max-width: 100%; }
   .site-shell .studio-image img,
   .site-shell .class-type { transition: none !important; }
 }
+
+
+/* Dark studio surface needs explicit light foreground; --paper is intentionally black. */
+.site-shell .studio-section { color: #fff; }
+.site-shell .studio-copy h2,
+.site-shell .studio-copy > p,
+.site-shell .studio-amenities,
+.site-shell .studio-image-label,
+.site-shell .studio-side-text { color: #fff; }
+.site-shell .studio-copy .eyebrow { color: #ff7a83; }
