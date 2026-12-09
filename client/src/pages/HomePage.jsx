@@ -8,8 +8,8 @@ import { openRazorpayCheckout } from '../razorpay';
 
 const fallbackPlans = [
   { id: 'essential', name: 'Essential', price: 49, currency: 'INR', description: 'A strong place to start.', features: ['Open gym, any day', '2 group classes / month', 'Locker + towel service', 'Member community'] },
-  { id: 'all-access', name: 'All Access', price: 89, currency: 'USD', description: 'Your whole training world.', features: ['Everything in Essential', 'Unlimited group classes', 'Sauna + recovery suite', '1 personal training session'], featured: true },
-  { id: 'founders', name: 'Founders', price: 149, currency: 'USD', description: 'Personal support, built in.', features: ['Everything in All Access', 'Weekly coach check-ins', 'Priority class booking', 'Monthly progress review'] },
+  { id: 'all-access', name: 'All Access', price: 89, currency: 'INR', description: 'Your whole training world.', features: ['Everything in Essential', 'Unlimited group classes', 'Sauna + recovery suite', '1 personal training session'], featured: true },
+  { id: 'founders', name: 'Founders', price: 149, currency: 'INR', description: 'Personal support, built in.', features: ['Everything in All Access', 'Weekly coach check-ins', 'Priority class booking', 'Monthly progress review'] },
 ];
 
 const reveal = { hidden: { opacity: 0, y: 26 }, show: { opacity: 1, y: 0, transition: { duration: .65, ease: [0.22, 1, 0.36, 1] } } };
