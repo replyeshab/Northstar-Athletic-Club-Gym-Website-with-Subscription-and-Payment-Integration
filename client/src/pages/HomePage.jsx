@@ -115,7 +115,7 @@ export default function HomePage({ onAuthRequest }) {
         <CinematicScene />
         <div className="hero-grain" aria-hidden="true" />
         <div className="hero-content">
-          <motion.div className="hero-main" initial="hidden" animate="show" variants={{ show: { transition: { staggerChildren: .1 } } }}>
+          <motion.div className="hero-main" initial="hidden" whileInView="show" viewport={{ once: false, amount: .18 }} variants={{ show: { transition: { staggerChildren: .1 } } }}>
             <motion.p variants={reveal} className="eyebrow hero-eyebrow"><span className="eyebrow-line" /> BUILT FOR THE WORK. MADE FOR THE MOMENT.</motion.p>
             <motion.h1 variants={reveal}>Earn your<br /><em>edge.</em></motion.h1>
             <motion.p variants={reveal} className="hero-copy">A considered training space for strength, discipline and the people who keep you moving forward.</motion.p>
@@ -125,16 +125,16 @@ export default function HomePage({ onAuthRequest }) {
             </motion.div>
             <motion.div variants={reveal} className="hero-footnote"><span className="status-pulse" /> STRENGTH <span className="footnote-divider">/</span> CONDITIONING <span className="footnote-divider">/</span> RECOVERY</motion.div>
           </motion.div>
-          <motion.div className="hero-card" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: .55 }} whileHover={{ y: -4, scale: 1.015 }}>
+          <motion.div className="hero-card" initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: false, amount: .15 }} transition={{ delay: .55 }} whileHover={{ y: -4, scale: 1.015 }}>
             <div className="hero-card-icon"><Dumbbell size={17} /></div><div><strong>A stronger standard</strong><span>Built one session at a time.</span></div><ArrowUpRight size={16} />
           </motion.div>
-          <motion.div className="hero-side-note" initial={{ opacity: 0, x: 12 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: .65 }}>22° 34' N<br />88° 22' E <span>KOLKATA, INDIA</span></motion.div>
+          <motion.div className="hero-side-note" initial={{ opacity: 0, x: 12 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: false, amount: .15 }} transition={{ delay: .65 }}>22° 34' N<br />88° 22' E <span>KOLKATA, INDIA</span></motion.div>
           <a className="hero-scroll" href="#approach"><span>SCROLL TO EXPLORE</span><ArrowDownRight size={16} /></a>
         </div>
         <div className="hero-index">01 <span>/</span> 04</div>
       </section>
 
-      <motion.section className="intro-strip" initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: .35 }} transition={{ duration: .65, ease: [0.22, 1, 0.36, 1] }}>
+      <motion.section className="intro-strip" initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: false, amount: .35 }} transition={{ duration: .65, ease: [0.22, 1, 0.36, 1] }}>
         <div className="intro-label"><span className="eyebrow">MORE THAN A WORKOUT</span><span className="intro-arrow"><ArrowDownRight size={17} /></span></div>
         <p>Strength is built <em>on purpose.</em><br />Show up. Put in the work.</p>
         <div className="intro-aside">Expert coaching. Intentional training.<br />A space that asks more of you.</div>
@@ -143,7 +143,7 @@ export default function HomePage({ onAuthRequest }) {
       <section className="approach-section section-pad" id="approach">
         <div className="section-topline"><span className="eyebrow">01 — THE NORTHSTAR WAY</span><span className="section-note">A better relationship with your body, built one visit at a time.</span></div>
         <div className="approach-grid">
-          <motion.div className="approach-heading" initial="hidden" whileInView="show" viewport={{ once: true, amount: .25 }} variants={reveal} whileHover={{ y: -3 }}>
+          <motion.div className="approach-heading" initial="hidden" whileInView="show" viewport={{ once: false, amount: .25 }} variants={reveal} whileHover={{ y: -3 }}>
             <h2>Strength is<br /><em>earned.</em></h2>
             <p>A focused training environment built around expert guidance, considered programming and measurable progress.</p>
             <a className="arrow-link" href="#studio">A little about us <ArrowUpRight size={15} /></a>
@@ -154,7 +154,7 @@ export default function HomePage({ onAuthRequest }) {
             <div className="visual-sticker"><span>GOOD<br />THINGS<br />TAKE<br />PRACTICE</span><span className="sticker-star">✳</span></div>
           </div>
         </div>
-        <motion.div className="values-row" initial={{ opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: .25 }} transition={{ duration: .65, staggerChildren: .12 }}>
+        <motion.div className="values-row" initial={{ opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: false, amount: .25 }} transition={{ duration: .65, staggerChildren: .12 }}>
           <div><span className="value-number">01</span><h3>Coaching with purpose.</h3><p>Good coaches meet you where you are, then help you find a little more.</p></div>
           <div><span className="value-number">02</span><h3>Progress you can measure.</h3><p>We celebrate consistency, curiosity, and the days you came anyway.</p></div>
           <div><span className="value-number">03</span><h3>Built around you.</h3><p>Beginner-friendly doesn't mean beginner-only. All bodies belong here.</p></div>
@@ -164,7 +164,7 @@ export default function HomePage({ onAuthRequest }) {
       <section className="class-section section-pad" id="classes">
         <div className="section-topline"><span className="eyebrow">02 — MOVE YOUR WAY</span><a className="arrow-link" href="#classes" onClick={(e) => { e.preventDefault(); bookSession(); }}>VIEW FULL SCHEDULE <ArrowUpRight size={15} /></a></div>
         <div className="class-heading-row"><h2>Find your<br /><em>next level.</em></h2><p>Strength, conditioning and mobility sessions led by coaches who know when to push and when to refine.</p></div>
-        <motion.div className="class-types" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: .18 }} transition={{ duration: .7 }}>
+        <motion.div className="class-types" initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: false, amount: .18 }} transition={{ duration: .7 }}>
           <div className="class-type class-type-photo strength"><div className="class-type-top"><span>01 / STRENGTH</span><ArrowUpRight size={18} /></div><div><h3>Lift with<br />intention.</h3><p>Build a base that carries you everywhere.</p></div></div>
           <div className="class-type class-type-photo ride"><div className="class-type-top"><span>02 / RIDE</span><ArrowUpRight size={18} /></div><div><h3>Find your<br />rhythm.</h3><p>Let the music do a little of the work.</p></div></div>
           <div className="class-type class-type-photo flow"><div className="class-type-top"><span>03 / MOBILITY</span><ArrowUpRight size={18} /></div><div><h3>Make room<br />to breathe.</h3><p>Move slower. Leave feeling lighter.</p></div></div>
@@ -184,8 +184,8 @@ export default function HomePage({ onAuthRequest }) {
       </section>
 
       <section className="studio-section" id="studio">
-        <motion.div className="studio-image" initial={{ opacity: 0, x: -24 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: .2 }} transition={{ duration: .7 }}><img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1600&q=85" alt="Warm, light-filled strength training studio" loading="lazy" /><span className="studio-image-label">THE CLUB / FLOOR 01</span></motion.div>
-        <motion.div className="studio-copy" initial={{ opacity: 0, x: 24 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: .2 }} transition={{ duration: .7, delay: .08 }}>
+        <motion.div className="studio-image" initial={{ opacity: 0, x: -24 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: false, amount: .2 }} transition={{ duration: .7 }}><img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1600&q=85" alt="Warm, light-filled strength training studio" loading="lazy" /><span className="studio-image-label">THE CLUB / FLOOR 01</span></motion.div>
+        <motion.div className="studio-copy" initial={{ opacity: 0, x: 24 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: false, amount: .2 }} transition={{ duration: .7, delay: .08 }}>
           <span className="eyebrow">03 — BUILT FOR THE WHOLE YOU</span>
           <h2>Train with<br />intent.<br /><em>Leave stronger.</em></h2>
           <p>Open floor plans, equipment that feels good to use, and a recovery room for when your body asks for a softer landing.</p>
@@ -199,7 +199,7 @@ export default function HomePage({ onAuthRequest }) {
         <div className="section-topline"><span className="eyebrow">04 — YOUR NEXT CHAPTER</span><span className="section-note">Simple plans. No weird pressure. Change your plan any time.</span></div>
         <div className="membership-heading"><h2>Find your<br /><em>way in.</em></h2><p>Start with what works today. We'll be here for wherever you go next.</p></div>
         <div className="plans-grid">
-          {plans.map((plan, index) => <motion.article className={'plan-card ' + (plan.featured ? 'featured' : '')} key={plan.id} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: index * .08 }} whileHover={{ y: -7, scale: 1.01 }} whileTap={{ scale: .99 }}>
+          {plans.map((plan, index) => <motion.article className={'plan-card ' + (plan.featured ? 'featured' : '')} key={plan.id} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: false }} transition={{ delay: index * .08 }} whileHover={{ y: -7, scale: 1.01 }} whileTap={{ scale: .99 }}>
             {plan.featured && <div className="plan-ribbon"><span>MEMBER FAVORITE</span><span>✳</span></div>}
             <div className="plan-top"><div><span className="eyebrow">{plan.id === 'founders' ? 'THE PERSONAL ONE' : plan.id === 'all-access' ? 'THE FULL PICTURE' : 'THE OPEN DOOR'}</span><h3>{plan.name}</h3><p>{plan.description}</p></div><span className="plan-mark">{index === 0 ? '01' : index === 1 ? '02' : '03'}</span></div>
             <div className="plan-price">{formatMoney(plan.price, plan.currency || 'USD')}<span>/ month</span></div>
@@ -213,7 +213,7 @@ export default function HomePage({ onAuthRequest }) {
       </section>
 
       <section className="community-section section-pad">
-        <motion.div className="community-heading" initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: .25 }} transition={{ duration: .65 }}><span className="eyebrow">A LITTLE MORE HUMAN</span><h2>There is no<br />one way to <em>strong.</em></h2></motion.div>
+        <motion.div className="community-heading" initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: false, amount: .25 }} transition={{ duration: .65 }}><span className="eyebrow">A LITTLE MORE HUMAN</span><h2>There is no<br />one way to <em>strong.</em></h2></motion.div>
         <div className="community-content">
           {reviews.length ? <div className="review-cards">{reviews.slice(0, 2).map((review) => <article className="review-card" key={review._id}><div className="review-stars">{Array.from({ length: review.rating || 5 }, (_, i) => <Star key={i} size={13} fill="currentColor" />)}</div><p>“{review.comment || 'A great session with a coach who really pays attention.'}”</p><span>{review.user?.name || 'Northstar member'} <i>/</i> {review.session?.title || 'Member note'}</span></article>)}</div> : <div className="community-note"><span className="community-icon"><Heart size={20} /></span><p>Not keeping score.<br /><em>Keeping each other going.</em></p><span>Our members make the club. Come find your people.</span></div>}
           <div className="community-stats"><div><strong>01</strong><span>Coach-led, always</span></div><div><strong>02</strong><span>Strength & recovery</span></div><div><strong>03</strong><span>Your neighborhood club</span></div></div>
@@ -223,7 +223,7 @@ export default function HomePage({ onAuthRequest }) {
 
       <section className="visit-section" id="visit">
         <div className="visit-topline"><span className="eyebrow">COME FIND US</span><span>THE COFFEE IS GOOD, TOO.</span></div>
-        <motion.div className="visit-main" initial={{ opacity: 0, y: 25 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: .2 }} transition={{ duration: .65 }}><h2>Better days<br />start <em>here.</em></h2><div className="visit-cta"><p>212 Park Street<br />Kolkata, 700001</p><p>Weekdays 6am — 10pm<br />Weekends 8am — 8pm</p><a className="button button-lime" href="#plans">Find your way in <ArrowUpRight size={16} /></a></div></motion.div>
+        <motion.div className="visit-main" initial={{ opacity: 0, y: 25 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: false, amount: .2 }} transition={{ duration: .65 }}><h2>Better days<br />start <em>here.</em></h2><div className="visit-cta"><p>212 Park Street<br />Kolkata, 700001</p><p>Weekdays 6am — 10pm<br />Weekends 8am — 8pm</p><a className="button button-lime" href="#plans">Find your way in <ArrowUpRight size={16} /></a></div></motion.div>
         <div className="visit-stamp">NORTH<br />STAR <span>✳</span><small>ATHLETIC CLUB</small></div>
       </section>
     </main>
