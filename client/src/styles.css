@@ -973,3 +973,133 @@ img { display: block; max-width: 100%; }
   .admin-signout svg { width: 13px; height: 13px; }
   .admin-top-right { gap: 6px; }
 }
+
+
+/* Cinematic Northstar home experience — scoped to the public landing page. */
+.site-shell {
+  --ink: #101112;
+  --ink-soft: #a9a39a;
+  --paper: #111315;
+  --cream: #191b1d;
+  --lime: #d5a15e;
+  --olive: #b88b55;
+  --line: rgba(232,220,205,.16);
+  color: #eee9e1;
+  background: #101112;
+}
+.site-shell .eyebrow { color: #b79a77; }
+.site-shell .wordmark,
+.site-shell .site-header .wordmark { color: #f3eee7; }
+.site-shell .wordmark small { color: rgba(243,238,231,.55); }
+.site-shell .brand-mark { border-color: rgba(243,238,231,.7); }
+.site-shell .button-dark { color: #171513; background: #d5a15e; }
+.site-shell .button-dark:hover:not(:disabled) { color: #171513; background: #e8bd83; }
+.site-shell .button-lime { color: #171513; background: #d5a15e; }
+.site-shell .button-lime:hover:not(:disabled) { background: #e8bd83; }
+.site-shell .button-ghost { border-color: rgba(243,238,231,.45); }
+.site-shell .button-ghost:hover:not(:disabled) { color: #171513; border-color: #d5a15e; background: #d5a15e; }
+.site-shell .main-nav a:hover,
+.site-shell .text-button:hover,
+.site-shell .arrow-link:hover { color: #e8bd83; }
+.site-shell .site-header { background: linear-gradient(180deg,rgba(8,9,10,.76),transparent); border-color: rgba(255,255,255,.13); }
+.site-shell .hero { min-height: min(900px,100svh); background: #08090a; }
+.site-shell .hero-photo {
+  background-image:
+    linear-gradient(90deg,rgba(5,6,7,.92) 0%,rgba(7,8,9,.72) 42%,rgba(7,8,9,.18) 100%),
+    linear-gradient(0deg,rgba(5,6,7,.76),transparent 48%),
+    url('https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=2400&q=90');
+  background-position: center,center,center 42%;
+  filter: saturate(.72) contrast(1.08);
+}
+.site-shell .hero h1 { font-size: clamp(82px,11vw,164px); letter-spacing: -.105em; }
+.site-shell .hero h1 em,
+.site-shell h2 em { color: #d5a15e; }
+.site-shell .hero-eyebrow { color: rgba(243,238,231,.76); }
+.site-shell .eyebrow-line,
+.site-shell .hero-scroll svg,
+.site-shell .hero-card > svg { color: #d5a15e; background: #d5a15e; }
+.site-shell .hero-card { border-color: rgba(213,161,94,.42); background: rgba(12,13,14,.68); box-shadow: 0 20px 70px rgba(0,0,0,.28); }
+.site-shell .hero-card-icon { color: #171513; background: #d5a15e; }
+.site-shell .hero-footnote .status-pulse { background: #d5a15e; box-shadow: 0 0 0 4px rgba(213,161,94,.18); }
+.site-shell .intro-strip { color: #171513; background: #d5a15e; }
+.site-shell .intro-strip .eyebrow,
+.site-shell .intro-aside { color: rgba(23,21,19,.72); }
+.site-shell .intro-arrow { border-color: rgba(23,21,19,.45); }
+.site-shell .approach-section,
+.site-shell .membership-section { color: #eee9e1; background: #111315; }
+.site-shell .approach-heading > p,
+.site-shell .class-heading-row > p,
+.site-shell .membership-heading > p,
+.site-shell .values-row p { color: #aaa39a; }
+.site-shell .approach-heading h2 em,
+.site-shell .class-heading-row h2 em,
+.site-shell .membership-heading h2 em,
+.site-shell .community-heading h2 em,
+.site-shell .schedule-head h3 em { color: #d5a15e; }
+.site-shell .approach-visual > img,
+.site-shell .studio-image img { filter: saturate(.55) contrast(1.08) brightness(.76); }
+.site-shell .visual-sticker { color: #171513; background: #d5a15e; }
+.site-shell .values-row { border-color: rgba(232,220,205,.16); }
+.site-shell .value-number { color: #c59a67; }
+.site-shell .values-row h3 { color: #f0e9df; }
+.site-shell .class-section { color: #eee9e1; background: #1a1c1e; }
+.site-shell .section-topline { border-color: rgba(232,220,205,.17); }
+.site-shell .section-note { color: #aaa39a; }
+.site-shell .class-type { box-shadow: inset 0 0 0 1px rgba(255,255,255,.08); transition: transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s; }
+.site-shell .class-type:hover { transform: translateY(-7px); box-shadow: 0 24px 55px rgba(0,0,0,.35),inset 0 0 0 1px rgba(213,161,94,.48); }
+.site-shell .class-type::before { background: linear-gradient(180deg,rgba(8,9,10,.34),rgba(8,9,10,.08) 28%,rgba(8,9,10,.88)); }
+.site-shell .schedule-list { border-color: rgba(232,220,205,.17); }
+.site-shell .schedule-row { border-color: rgba(232,220,205,.14); }
+.site-shell .schedule-class strong,
+.site-shell .schedule-date span { color: #eee9e1; }
+.site-shell .schedule-date b,
+.site-shell .schedule-class small,
+.site-shell .schedule-duration { color: #a9a39a; }
+.site-shell .schedule-action { color: #d5a15e; border-color: rgba(213,161,94,.5); }
+.site-shell .schedule-action:hover { color: #111315; background: #d5a15e; }
+.site-shell .schedule-empty { color: #aaa39a; }
+.site-shell .studio-section { background: #0c0d0e; }
+.site-shell .studio-copy .eyebrow { color: #c49b6d; }
+.site-shell .studio-copy h2 em { color: #d5a15e; }
+.site-shell .studio-copy > p,
+.site-shell .studio-amenities { color: rgba(243,238,231,.7); }
+.site-shell .studio-amenities svg,
+.site-shell .studio-copy .arrow-link { color: #d5a15e; }
+.site-shell .membership-section { background: #111315; }
+.site-shell .plan-card { color: #eee9e1; border-color: rgba(232,220,205,.2); background: #191b1d; }
+.site-shell .plan-card.featured { border-color: #d5a15e; background: #24201b; }
+.site-shell .plan-ribbon { color: #171513; background: #d5a15e; }
+.site-shell .plan-top p,
+.site-shell .plan-price span { color: #aaa39a; }
+.site-shell .plan-card li { color: #d0c8bd; }
+.site-shell .plan-card li svg { color: #d5a15e; }
+.site-shell .plan-rule,
+.site-shell .plan-footnote { border-color: rgba(232,220,205,.17); }
+.site-shell .button-plan { color: #eee9e1; border-color: rgba(232,220,205,.36); }
+.site-shell .button-plan:hover:not(:disabled) { color: #171513; background: #d5a15e; }
+.site-shell .plan-footnote > span { color: #aaa39a; }
+.site-shell .plan-footnote a { color: #e8bd83; }
+.site-shell .community-section { color: #eee9e1; background: #1a1c1e; }
+.site-shell .community-note { border-color: rgba(232,220,205,.18); background: rgba(255,255,255,.035); }
+.site-shell .community-icon { color: #171513; background: #d5a15e; }
+.site-shell .community-note > span:last-child,
+.site-shell .community-stats span { color: #aaa39a; }
+.site-shell .community-stats strong { color: #d5a15e; }
+.site-shell .community-link { color: #eee9e1; }
+.site-shell .visit-section { color: #eee9e1; background: linear-gradient(115deg,rgba(8,9,10,.96),rgba(15,16,17,.76)),url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2200&q=85') center/cover; }
+.site-shell .visit-stamp { border-color: rgba(213,161,94,.65); color: #d5a15e; }
+.site-shell .site-footer { color: #eee9e1; border-color: rgba(232,220,205,.16); background: #090a0b; }
+.site-shell .site-footer .wordmark { color: #eee9e1; }
+.site-shell .site-footer .wordmark small { color: #aaa39a; }
+.site-shell .footer-links a,
+.site-shell .footer-note { color: #aaa39a; }
+.site-shell .footer-links a:hover { color: #d5a15e; }
+.site-shell .toast { border-color: rgba(213,161,94,.35); }
+@media (max-width: 700px) {
+  .site-shell .hero-photo { background-image: linear-gradient(90deg,rgba(5,6,7,.9),rgba(7,8,9,.54) 100%),linear-gradient(0deg,rgba(5,6,7,.76),transparent 42%),url('https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=1500&q=85'); background-position: center,center,58% center; }
+  .site-shell .hero h1 { font-size: clamp(72px,18vw,116px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-shell .hero-photo { animation: none; transform: none; }
+  .site-shell .class-type { transition: none; }
+}
